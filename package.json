@@ -47,7 +47,7 @@
   },
   "devDependencies": {
     "@mi11er/eslint-config": "^3.0.5",
-    "commitizen": "^4.3.2",
+    "commitizen": "^5.0.0",
     "cz-conventional-changelog": "^3.3.0",
     "eslint": "^10.0.0",
     "eslint-plugin-import-x": "^4.0.0",
